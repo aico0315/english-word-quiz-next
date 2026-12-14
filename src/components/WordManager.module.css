@@ -12,11 +12,6 @@
   scroll-margin-top: 60px;
 }
 
-.addQuestionArea input,
-.addQuestionArea textarea {
-  background-color: var(--baseColor);
-}
-
 :global(.return-menu-btn).inPageFlow {
   position: static;
 }
